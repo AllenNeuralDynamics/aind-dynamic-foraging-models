@@ -52,3 +52,6 @@ class ParamsSymbols(str, Enum):
     slow_choice_trace_weight = R"$\vartheta$"
     fast_choice_trace_step_size = R"$\tau_F$"
     slow_choice_trace_step_size = R"$\tau_S$"
+    sigma_alpha = R"$\sigma_{\alpha}$"  # MMLPF: random-walk SD of logit(alpha)
+    sigma_beta = R"$\sigma_{\beta}$"  # MMLPF: random-walk SD of log(beta)
+    sigma_phi = R"$\sigma_{\phi}$"  # MMLPF: random-walk SD of phi
